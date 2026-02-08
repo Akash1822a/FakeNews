@@ -96,7 +96,7 @@ Portfolio/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Honey-30/Portfolio.git
+   git clone https://github.com/Akash1822a/FakeNews
    cd Portfolio
    ```
 
